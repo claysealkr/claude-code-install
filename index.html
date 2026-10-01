@@ -180,7 +180,7 @@
   </style>
 </head>
 <body>
-  <div class="last-updated">Last updated: July 30, 2026</div>
+  <div class="last-updated">Last updated: October 1, 2026</div>
   <div class="container">
     <header>
       <h1>Install Claude Code on Mac</h1>
@@ -278,6 +278,21 @@
       </div>
       <div class="tip"><strong>Note:</strong> A lot of text will scroll by — that's normal. Also... it may look like it's doing nothing. Be patient. Wait until a new line appears where you can type again — it will look something like <span class="badge">username@machine ~ %</span> — before continuing.</div>
       <div class="tip"><strong>Note:</strong> This uses Anthropic's native installer — the official way to install Claude Code. (The alternative is installing via npm, but the native installer is recommended.)</div>
+      <p style="margin-top: 16px; margin-bottom: 8px;">Confirm it installed correctly:</p>
+      <div class="code-block">
+        <span id="cmd1version">claude --version</span>
+        <button class="copy-btn" onclick="copyText('cmd1version', this)">Copy</button>
+      </div>
+      <div class="tip"><strong>Tip:</strong> You should see a version number. If instead you see "command not found: claude", don't worry — this is a common hiccup and it's a quick fix. Run this command, then try again:</div>
+      <div class="code-block" style="margin-top: 10px;">
+        <span id="cmd1pathfix">printf '\nexport PATH="$HOME/.local/bin:$PATH"\n' >> ~/.zshrc && source ~/.zshrc</span>
+        <button class="copy-btn" onclick="copyText('cmd1pathfix', this)">Copy</button>
+      </div>
+      <p style="margin-top: 10px; margin-bottom: 8px;">Then confirm again:</p>
+      <div class="code-block">
+        <span id="cmd1versioncheck">claude --version</span>
+        <button class="copy-btn" onclick="copyText('cmd1versioncheck', this)">Copy</button>
+      </div>
     </div>
 
     <!-- Step 5 -->

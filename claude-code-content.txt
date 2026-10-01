@@ -12,7 +12,7 @@ Install Claude Code on Mac
 A step-by-step guide — no experience needed
 
 ---LAST_UPDATED---
-July 30, 2026
+October 1, 2026
 
 ---STEP---
 TITLE: Request Access Permissions
@@ -54,6 +54,12 @@ INTRO: Copy and paste this command into Terminal, then press Return:
 COMMAND: curl -fsSL https://claude.ai/install.sh | bash
 TIP: A lot of text will scroll by — that's normal. Also... it may look like it's doing nothing. Be patient. Wait until a new line appears where you can type again — it will look something like username@machine ~ % — before continuing.
 NOTE: This uses Anthropic's native installer — the official way to install Claude Code. (The alternative is installing via npm, but the native installer is recommended.)
+- Confirm it installed correctly:
+COMMAND: claude --version
+TIP: You should see a version number. If instead you see "command not found: claude", don't worry — this is a common hiccup and it's a quick fix. Run this command, then try again:
+COMMAND: printf '\nexport PATH="$HOME/.local/bin:$PATH"\n' >> ~/.zshrc && source ~/.zshrc
+- Then confirm again:
+COMMAND: claude --version
 
 ---STEP---
 TITLE: Get an API Key
