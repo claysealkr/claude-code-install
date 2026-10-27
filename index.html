@@ -180,7 +180,7 @@
   </style>
 </head>
 <body>
-  <div class="last-updated">Last updated: October 1, 2026</div>
+  <div class="last-updated">Last updated: October 27, 2026</div>
   <div class="container">
     <header>
       <h1>Install Claude Code on Mac</h1>
@@ -324,11 +324,15 @@
       <p style="margin-bottom: 16px;">Now you'll create a configuration file that points Claude Code to Kroger's internal AI endpoint and connects it to your API key.</p>
       <ol>
         <li>Open Terminal if it is not already open</li>
-        <li>Open (or create) the file <span class="badge">~/.claude/settings.json</span> in TextEdit. Make sure the file is a <strong>Plain Text Document</strong>, not a Rich Text Document (.rtf).</li>
+        <li>Paste this command into Terminal and press <kbd>Return</kbd> — it opens the configuration file in TextEdit, creating it automatically if it doesn't exist yet:</li>
       </ol>
-<div class="tip"><strong>Note:</strong> The <span class="badge">.claude</span> folder is hidden by default in Finder. To reveal hidden folders, open Finder and press <kbd>&#8984;</kbd> + <kbd>Shift</kbd> + <kbd>.</kbd></div>
+      <div class="code-block">
+        <span id="cmd5open">open -e ~/.claude/settings.json</span>
+        <button class="copy-btn" onclick="copyText('cmd5open', this)">Copy</button>
+      </div>
       <ol start="3">
-        <li>Paste in the configuration below, replacing <span class="badge">&lt;replace_with_your_apikey&gt;</span> (including the angle brackets) with the API key you created in the previous step:</li>
+        <li>If the file already has content in it, select all of it (<kbd>&#8984;</kbd> + <kbd>A</kbd>) and delete it before pasting in the new configuration</li>
+        <li>Paste in the configuration below, replacing <span class="badge">&lt;replace_with_your_apikey&gt;</span> (remove angle brackets as well) with the API key you created in the previous step:</li>
       </ol>
       <div class="code-block" style="display: block; white-space: pre; overflow-x: auto; position: relative; padding-right: 80px;">
         <button class="copy-btn" onclick="copyText('config', this)" style="position: absolute; top: 12px; right: 12px;">Copy</button>
@@ -359,7 +363,7 @@
 }</span>
       </div>
       <ol start="4">
-        <li>Save the file</li>
+        <li>Save the file (<kbd>&#8984;</kbd> + <kbd>S</kbd>) — if TextEdit asks about the format, keep it as <strong>Plain Text</strong></li>
       </ol>
     </div>
 
