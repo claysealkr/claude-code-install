@@ -12,7 +12,7 @@ Install Claude Code on Mac
 A step-by-step guide — no experience needed
 
 ---LAST_UPDATED---
-October 27, 2026
+December 11, 2026
 
 ---STEP---
 TITLE: Request Access Permissions
@@ -130,6 +130,16 @@ COMMAND: sudo chown -R $USER ~/.certs
 TITLE: Start Claude Code
 INTRO: In Terminal, type this and press Return:
 COMMAND: claude
+
+---STEP---
+TITLE: Connect the Mural MCP Server (Optional)
+INTRO: Claude Code can connect to Mural to read and interact with mural boards directly.
+STEPS:
+- In Terminal, run: claude mcp add --transport http mural https://mcp-canvas.mural.co/mcp
+- Start a new Claude Code session: claude
+- Type /mcp in Claude Code, select "mural", then choose "Authenticate"
+- A browser window will open — sign in and approve access
+- Type /mcp again to confirm — you should see: Authentication successful. Connected to mural
 
 ---STEP---
 TITLE: Connect the Figma MCP Server (Optional)

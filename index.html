@@ -180,7 +180,7 @@
   </style>
 </head>
 <body>
-  <div class="last-updated">Last updated: October 27, 2026</div>
+  <div class="last-updated">Last updated: December 11, 2026</div>
   <div class="container">
     <header>
       <h1>Install Claude Code on Mac</h1>
@@ -458,6 +458,32 @@ setup-certs</span>
     </div>
 
     <!-- Step 9 -->
+    <div class="step">
+      <div class="step-header">
+        <div class="step-number"></div>
+        <h2>Connect the Mural MCP Server <span style="font-size: 0.9rem; font-weight: 400; color: #6e6e73;">(optional)</span></h2>
+      </div>
+      <p style="margin-bottom: 16px;">Claude Code can connect to Mural to read and interact with mural boards directly.</p>
+      <ol>
+        <li>In Terminal, run:
+          <div class="code-block" style="margin-top: 10px; overflow: hidden;">
+            <span id="muralmcp" style="overflow-x: auto; white-space: nowrap; min-width: 0;">claude mcp add --transport http mural https://mcp-canvas.mural.co/mcp</span>
+            <button class="copy-btn" onclick="copyText('muralmcp', this)" style="flex-shrink: 0;">Copy</button>
+          </div>
+        </li>
+        <li>Start a new Claude Code session:
+          <div class="code-block" style="margin-top: 10px;">
+            <span id="muralclaude">claude</span>
+            <button class="copy-btn" onclick="copyText('muralclaude', this)">Copy</button>
+          </div>
+        </li>
+        <li>Type <span class="badge">/mcp</span> in Claude Code, select <strong>mural</strong>, then choose <strong>Authenticate</strong></li>
+        <li>A browser window will open — sign in and approve access</li>
+        <li>Type <span class="badge">/mcp</span> again to confirm — you should see: <em>Authentication successful. Connected to mural</em></li>
+      </ol>
+    </div>
+
+    <!-- Step 10 -->
     <div class="step">
       <div class="step-header">
         <div class="step-number"></div>
