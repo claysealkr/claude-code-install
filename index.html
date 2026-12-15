@@ -451,11 +451,25 @@ setup-certs</span>
         <div class="step-number"></div>
         <h2>Start Claude Code</h2>
       </div>
-      <p style="margin-bottom: 8px;">In Terminal, type this and press <kbd>Return</kbd>:</p>
+      <p style="margin-bottom: 16px;">In Terminal, type this and press <kbd>Return</kbd>:</p>
       <div class="code-block">
         <span id="cmd2">claude</span>
         <button class="copy-btn" onclick="copyText('cmd2', this)">Copy</button>
       </div>
+      <ol style="margin-top: 16px;">
+        <li>The first time you run it, Claude Code will ask you to choose a theme (light, dark, or colorblind-friendly) — pick whichever you like using the arrow keys and press <kbd>Return</kbd></li>
+        <li>Next, it will ask "Do you trust the files in this folder?" — choose <strong>Yes</strong>, this is just a safety check so Claude doesn't run in a folder you don't recognize</li>
+        <li>You'll then see a welcome screen with the Claude Code logo, your working directory, and a tips box — this is normal, it's just Claude's starting screen</li>
+        <li>Below that, you'll see a text box where you can type — this is where you talk to Claude</li>
+        <li>Try asking Claude something to confirm it's connected:
+          <div class="code-block" style="margin-top: 10px;">
+            <span id="cmd2-test">What would you name yourself if you were a houseplant?</span>
+            <button class="copy-btn" onclick="copyText('cmd2-test', this)">Copy</button>
+          </div>
+        </li>
+        <li>If you get a response, you're fully set up</li>
+      </ol>
+      <div class="tip"><strong>Note:</strong> If you don't get a response, or you see a connection error, double check the certificate setup step above — that's the most common cause.</div>
     </div>
 
     <!-- Step 9 -->
