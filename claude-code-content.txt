@@ -12,7 +12,7 @@ Install Claude Code on Mac
 A step-by-step guide — no experience needed
 
 ---LAST_UPDATED---
-December 11, 2026
+December 15, 2026
 
 ---STEP---
 TITLE: Request Access Permissions
@@ -123,8 +123,9 @@ STEPS:
 - Verify the setup worked:
   COMMAND: echo $NODE_EXTRA_CA_CERTS
 TIP: You only need to do this once. The script will run automatically every time you open a new Terminal window.
-NOTE: If you see "permission denied" when the script runs, the .certs folder may have been created with admin ownership. Fix it with this command, then run source ~/.zshrc again:
-COMMAND: sudo chown -R $USER ~/.certs
+NOTE: If you see "permission denied" when the script runs, the .certs folder may have been created with admin ownership. Fix it with this command (replace [your-user-id] with your user ID, likely your EUID):
+COMMAND: sudo chown -R [your-user-id] ~/.certs
+Then run source ~/.zshrc again.
 
 ---STEP---
 TITLE: Start Claude Code
